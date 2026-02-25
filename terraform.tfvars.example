@@ -1,0 +1,47 @@
+# Example Terraform variables
+# Copy this file to terraform.tfvars and customize as needed
+
+aws_region    = "us-east-1"
+project_name  = "realm9"
+environment   = "dev"
+
+# Custom bucket name (optional - leave empty for auto-generated name)
+# bucket_name = "my-custom-bucket-name"
+
+# Bucket settings
+versioning_enabled  = true
+force_destroy       = false
+block_public_access = true
+
+# Encryption (optional - leave empty for AES256, provide KMS ARN for KMS encryption)
+# kms_key_arn = "arn:aws:kms:us-east-1:123456789012:key/your-key-id"
+
+# Lifecycle rules (optional)
+# lifecycle_rules = [
+#   {
+#     id                                 = "archive-old-objects"
+#     enabled                            = true
+#     prefix                             = "logs/"
+#     transition_days                    = 30
+#     transition_storage_class           = "STANDARD_IA"
+#     expiration_days                    = 365
+#     noncurrent_version_expiration_days = 90
+#   }
+# ]
+
+# CORS rules (optional)
+# cors_rules = [
+#   {
+#     allowed_headers = ["*"]
+#     allowed_methods = ["GET", "PUT", "POST"]
+#     allowed_origins = ["https://example.com"]
+#     expose_headers  = ["ETag"]
+#     max_age_seconds = 3600
+#   }
+# ]
+
+# Additional tags
+# tags = {
+#   Team    = "platform"
+#   Project = "data-lake"
+# }
